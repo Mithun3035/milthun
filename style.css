@@ -27,29 +27,34 @@ body {
 
 /* Navbar Outer Wrapper */
 .navbar-wrapper {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  width: 100%;
-  padding: 14px 0;
-  background: transparent;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    padding: 0 20px; /* Top gap removed */
+    background: transparent;
 }
 
 /* Main Luxury Black & Gold Bar */
 .bhim-navbar {
-  position: relative;
-  width: 100%;
-  min-height: 86px;
-  background: linear-gradient(135deg, #050505 0%, #141210 50%, #050505 100%);
-  border-top: 2.5px solid var(--gold-primary);
-  border-bottom: 2.5px solid var(--gold-primary);
-  box-shadow: 
-    0 10px 30px rgba(0, 0, 0, 0.45),
-    inset 0 0 25px rgba(245, 184, 46, 0.12);
-  display: flex;
-  align-items: center;
-  overflow: visible;
-  transition: var(--transition-smooth);
+    position: relative;
+    width: 100%;
+    max-width: 1450px;
+    min-height: 86px;
+    margin: 0 auto;
+
+    background: linear-gradient(135deg, #050505 0%, #141210 50%, #050505 100%);
+    border-top: 2.5px solid var(--gold-primary);
+    border-bottom: 2.5px solid var(--gold-primary);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.45),
+        inset 0 0 25px rgba(245, 184, 46, 0.12);
+
+    display: flex;
+    align-items: center;
+    overflow: visible;
+    transition: var(--transition-smooth);
 }
 
 /* Subtle Diagonal Texture inside Navbar */
@@ -2319,4 +2324,56 @@ body {
         flex-direction: column;
         text-align: center;
     }
+}
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .navbar-wrapper {
+        padding: 12px 10px 0;
+    }
+}
+/* ===== FULL WIDTH NAVBAR - REMOVE ALL OUTER GAPS ===== */
+
+.navbar-wrapper {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.bhim-navbar {
+    width: 100%;
+    max-width: 100% !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+}
+
+.nav-container {
+    width: 100%;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 35px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .navbar-wrapper {
+        padding: 0 !important;
+    }
+
+    .nav-container {
+        padding: 0 18px;
+    }
+}
+/* Remove Triangle Corner Designs */
+.corner-accent,
+.left-corner,
+.right-corner {
+    display: none !important;
 }
