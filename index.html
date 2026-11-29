@@ -1,176 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BHIM Photography Studio - Navbar</title>
-  <!-- Google Fonts for Luxury Typography -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  <!-- Separate CSS File -->
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BHIM Photography Studio - Navbar</title>
+    <!-- Google Fonts for Luxury Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Separate CSS File -->
+    <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
-  <!-- Luxury Golden Navbar -->
-  <header class="navbar-wrapper">
-    <nav class="bhim-navbar" id="navbar">
-      <!-- Top & Bottom Animated Golden Light Flares -->
-      <span class="gold-flare flare-top-left"></span>
-      <span class="gold-flare flare-top-mid"></span>
-      <span class="gold-flare flare-bottom-left"></span>
-      <span class="gold-flare flare-bottom-mid"></span>
+    <!-- Luxury Golden Navbar -->
+    <header class="navbar-wrapper">
+        <nav class="bhim-navbar" id="navbar">
+            <!-- Top & Bottom Animated Golden Light Flares -->
+            <span class="gold-flare flare-top-left"></span>
+            <span class="gold-flare flare-top-mid"></span>
+            <span class="gold-flare flare-bottom-left"></span>
+            <span class="gold-flare flare-bottom-mid"></span>
 
-      <!-- Corner Gold Accents (Matching Image Ends) -->
-      <div class="corner-accent left-corner"></div>
-      <div class="corner-accent right-corner"></div>
+            <!-- Corner Gold Accents (Matching Image Ends) -->
+            <div class="corner-accent left-corner"></div>
+            <div class="corner-accent right-corner"></div>
 
-      <div class="nav-container">
-        <!-- Brand Logo Area (B-Camera Icon Removed, Ready for Your PNG) -->
-        <a href="#home" class="brand-logo" aria-label="BHIM Photography Studio">
-          <!-- अपनी PNG फाइल यहाँ लगाएं (e.g., bhim-text-logo.png या bhim-logo.png) -->
-          <img 
-            src="logo.png" 
-            alt="BHIM Photography Studio" 
-            class="logo-img"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-          <!-- Fallback Text (यदि PNG फाइल फोल्डर में न मिले तो यह दिखेगा) -->
-          <div class="logo-fallback" style="display: none;">
-            <span class="brand-title">BHIM</span>
-            <span class="brand-subtitle">PHOTOGRAPHY STUDIO</span>
-            <span class="brand-tagline">Capturing Your Best Moments</span>
-          </div>
-        </a>
+            <div class="nav-container">
+                <!-- Brand Logo Area (B-Camera Icon Removed, Ready for Your PNG) -->
+                <a href="#home" class="brand-logo" aria-label="BHIM Photography Studio">
+                    <!-- अपनी PNG फाइल यहाँ लगाएं (e.g., bhim-text-logo.png या bhim-logo.png) -->
+                    <img src="logo.png" alt="BHIM Photography Studio" class="logo-img"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <!-- Fallback Text (यदि PNG फाइल फोल्डर में न मिले तो यह दिखेगा) -->
+                    <div class="logo-fallback" style="display: none;">
+                        <span class="brand-title">BHIM</span>
+                        <span class="brand-subtitle">PHOTOGRAPHY STUDIO</span>
+                        <span class="brand-tagline">Capturing Your Best Moments</span>
+                    </div>
+                </a>
 
-        <!-- Navigation Menu Links -->
-        <ul class="nav-links" id="navLinks">
-          <li class="nav-item">
-            <a href="#home" class="nav-link active">
-              Home
-              <span class="link-glow"></span>
-            </a>
-          </li>
-          <li class="nav-divider"></li>
-          <li class="nav-item">
-            <a href="#about" class="nav-link">
-              About
-              <span class="link-glow"></span>
-            </a>
-          </li>
-          <li class="nav-divider"></li>
-          <li class="nav-item">
-            <a href="#services" class="nav-link">
-              Services
-              <span class="link-glow"></span>
-            </a>
-          </li>
-          <li class="nav-divider"></li>
-          <li class="nav-item">
-            <a href="#recent-works" class="nav-link">
-              Recent Works
-              <span class="link-glow"></span>
-            </a>
-          </li>
-          <li class="nav-divider"></li>
-          <li class="nav-item">
-            <a href="#contact" class="nav-link">
-              Contact
-              <span class="link-glow"></span>
-            </a>
-          </li>
-          <!-- Mobile Admin Button -->
-          <li class="nav-item mobile-only">
-            <a href="#admin" class="admin-btn">
-              <svg class="admin-icon" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.33 0-10 1.67-10 5v3h20v-3c0-3.33-6.67-5-10-5z"/>
-              </svg>
-              <span>Admin</span>
-            </a>
-          </li>
-        </ul>
+                <!-- Navigation Menu Links -->
+                <ul class="nav-links" id="navLinks">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">
+                            Home
+                            <span class="link-glow"></span>
+                        </a>
+                    </li>
+                    <li class="nav-divider"></li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">
+                            About
+                            <span class="link-glow"></span>
+                        </a>
+                    </li>
+                    <li class="nav-divider"></li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">
+                            Services
+                            <span class="link-glow"></span>
+                        </a>
+                    </li>
+                    <li class="nav-divider"></li>
+                    <li class="nav-item">
+                        <a href="#recent-works" class="nav-link">
+                            Recent Works
+                            <span class="link-glow"></span>
+                        </a>
+                    </li>
+                    <li class="nav-divider"></li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">
+                            Contact
+                            <span class="link-glow"></span>
+                        </a>
+                    </li>
+                    <!-- Mobile Admin Button -->
+                    <li class="nav-item mobile-only">
+                        <a href="#admin" class="admin-btn">
+                            <svg class="admin-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.33 0-10 1.67-10 5v3h20v-3c0-3.33-6.67-5-10-5z" />
+                            </svg>
+                            <span>Admin</span>
+                        </a>
+                    </li>
+                </ul>
 
-        <!-- Desktop Admin Button -->
-        <div class="nav-actions">
-          <a href="#admin" class="admin-btn" id="adminBtn">
-            <svg class="admin-icon" viewBox="0 0 24 24" fill="url(#goldGrad)">
-              <defs>
-                <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#fff0a6" />
-                  <stop offset="50%" stop-color="#f5b82e" />
-                  <stop offset="100%" stop-color="#b87a14" />
-                </linearGradient>
-              </defs>
-              <path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.33 0-10 1.67-10 5v3h20v-3c0-3.33-6.67-5-10-5z"/>
+                <!-- Desktop Admin Button -->
+                <div class="nav-actions">
+                    <a href="#admin" class="admin-btn" id="adminBtn">
+                        <svg class="admin-icon" viewBox="0 0 24 24" fill="url(#goldGrad)">
+                            <defs>
+                                <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#fff0a6" />
+                                    <stop offset="50%" stop-color="#f5b82e" />
+                                    <stop offset="100%" stop-color="#b87a14" />
+                                </linearGradient>
+                            </defs>
+                            <path
+                                d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.33 0-10 1.67-10 5v3h20v-3c0-3.33-6.67-5-10-5z" />
+                        </svg>
+                        <span>Admin</span>
+                        <span class="btn-bottom-glow"></span>
+                    </a>
+
+                    <!-- Responsive Hamburger Button -->
+                    <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <!-- ONLY MAIN HERO SECTION (NO NAVBAR) -->
+    <main class="hero-section" id="home">
+        <!-- Background Photo Layer -->
+        <div class="hero-bg" id="heroBg"></div>
+
+        <!-- Smart Dark Overlay (ताकि बैकग्राउंड के ऊपर टेक्स्ट एकदम साफ़ दिखे) -->
+        <div class="hero-overlay"></div>
+
+        <!-- Ambient Golden Spotlight -->
+        <div class="ambient-glow"></div>
+
+        <!-- Center Main Content -->
+        <div class="hero-content">
+            <p class="hero-kicker reveal-up">WELCOME TO OUR WORLD</p>
+
+            <h1 class="hero-title reveal-up delay-1">
+                <span class="title-top">BHIM</span>
+                <span class="title-bottom">PHOTO STUDIO</span>
+            </h1>
+
+            <p class="hero-subtitle reveal-up delay-2">
+                Capturing Your Beautiful Moments Forever
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="hero-buttons reveal-up delay-3">
+                <a href="#recent-works" class="btn-primary">
+                    <span>View Our Works</span>
+                    <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                </a>
+
+                <a href="#contact" class="btn-secondary">
+                    <svg class="btn-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="3" y="5" width="18" height="14" rx="2" />
+                        <path d="M3 7l9 6 9-6" />
+                    </svg>
+                    <span>Contact Us</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Bottom Scroll Down Arrow -->
+        <a href="#about" class="scroll-down-btn" aria-label="Scroll Down">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
             </svg>
-            <span>Admin</span>
-            <span class="btn-bottom-glow"></span>
-          </a>
-
-          <!-- Responsive Hamburger Button -->
-          <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-          </button>
-        </div>
-      </div>
-    </nav>
-  </header>
-
-
-
-  <!-- ONLY MAIN HERO SECTION (NO NAVBAR) -->
-  <main class="hero-section" id="home">
-    <!-- Background Photo Layer -->
-    <div class="hero-bg" id="heroBg"></div>
-
-    <!-- Smart Dark Overlay (ताकि बैकग्राउंड के ऊपर टेक्स्ट एकदम साफ़ दिखे) -->
-    <div class="hero-overlay"></div>
-
-    <!-- Ambient Golden Spotlight -->
-    <div class="ambient-glow"></div>
-
-    <!-- Center Main Content -->
-    <div class="hero-content">
-      <p class="hero-kicker reveal-up">WELCOME TO OUR WORLD</p>
-
-      <h1 class="hero-title reveal-up delay-1">
-        <span class="title-top">BHIM</span>
-        <span class="title-bottom">PHOTO STUDIO</span>
-      </h1>
-
-      <p class="hero-subtitle reveal-up delay-2">
-        Capturing Your Beautiful Moments Forever
-      </p>
-
-      <!-- Action Buttons -->
-      <div class="hero-buttons reveal-up delay-3">
-        <a href="#recent-works" class="btn-primary">
-          <span>View Our Works</span>
-          <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/>
-          </svg>
         </a>
-
-        <a href="#contact" class="btn-secondary">
-          <svg class="btn-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-            <rect x="3" y="5" width="18" height="14" rx="2"/>
-            <path d="M3 7l9 6 9-6"/>
-          </svg>
-          <span>Contact Us</span>
-        </a>
-      </div>
-    </div>
-
-    <!-- Bottom Scroll Down Arrow -->
-    <a href="#about" class="scroll-down-btn" aria-label="Scroll Down">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/>
-      </svg>
-    </a>
-  </main>
+    </main>
 
 
 
@@ -188,105 +190,98 @@
 
 
 
-      <!-- ================= ABOUT SECTION ================= -->
-<section class="about-section" id="about">
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="about-section" id="about">
 
-    <div class="about-container">
+        <div class="about-container">
 
-        <!-- LEFT: ABOUT IMAGE -->
-        <div class="about-image-wrapper">
+            <!-- LEFT: ABOUT IMAGE -->
+            <div class="about-image-wrapper">
 
-            <div class="about-image-border"></div>
+                <div class="about-image-border"></div>
 
-            <div class="about-image">
-                <img
-                    src="about-studio.png"
-                    alt="Bhim Photography Studio camera and photography setup"
-                    loading="lazy"
-                />
+                <div class="about-image">
+                    <img src="about-studio.png" alt="Bhim Photography Studio camera and photography setup"
+                        loading="lazy" />
 
-                <div class="image-overlay"></div>
+                    <div class="image-overlay"></div>
 
-                <div class="image-caption">
-                    <span>BHIM PHOTOGRAPHY</span>
-                    <p>Capturing Beautiful Memories</p>
-                </div>
-            </div>
-
-            <div class="image-decoration decoration-one"></div>
-            <div class="image-decoration decoration-two"></div>
-
-        </div>
-
-
-        <!-- RIGHT: ABOUT CONTENT -->
-        <div class="about-content">
-
-            <div class="about-label">
-                <span class="label-line"></span>
-                <span>ABOUT US</span>
-                <span class="label-line"></span>
-            </div>
-
-            <h2 class="about-title">
-                About <span>Bhim</span><br>
-                Photo Studio
-            </h2>
-
-            <div class="about-title-underline"></div>
-
-            <p class="about-description">
-                Welcome to Bhim Photo Studio, where every photograph
-                tells a beautiful story. We believe that every special
-                moment deserves to be remembered forever.
-            </p>
-
-            <p class="about-description">
-                Our passion for photography helps us capture emotions,
-                celebrations, wedding memories and beautiful moments
-                with creativity and perfection.
-            </p>
-
-            <!-- FEATURES -->
-            <div class="about-features">
-
-                <div class="feature-item">
-                    <div class="feature-icon">✦</div>
-                    <div>
-                        <h4>Creative Vision</h4>
-                        <p>Every frame tells a story.</p>
+                    <div class="image-caption">
+                        <span>BHIM PHOTOGRAPHY</span>
+                        <p>Capturing Beautiful Memories</p>
                     </div>
                 </div>
 
-                <div class="feature-item">
-                    <div class="feature-icon">✧</div>
-                    <div>
-                        <h4>Special Moments</h4>
-                        <p>Memories that last forever.</p>
-                    </div>
-                </div>
+                <div class="image-decoration decoration-one"></div>
+                <div class="image-decoration decoration-two"></div>
 
             </div>
 
-            <!-- BUTTON -->
-            <a href="#services" class="about-button">
-                <span>Discover More</span>
 
-                <svg viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2">
-                    <path d="M5 12h14M13 6l6 6-6 6"/>
-                </svg>
-            </a>
+            <!-- RIGHT: ABOUT CONTENT -->
+            <div class="about-content">
+
+                <div class="about-label">
+                    <span class="label-line"></span>
+                    <span>ABOUT US</span>
+                    <span class="label-line"></span>
+                </div>
+
+                <h2 class="about-title">
+                    About <span>Bhim</span><br>
+                    Photo Studio
+                </h2>
+
+                <div class="about-title-underline"></div>
+
+                <p class="about-description">
+                    Welcome to Bhim Photo Studio, where every photograph
+                    tells a beautiful story. We believe that every special
+                    moment deserves to be remembered forever.
+                </p>
+
+                <p class="about-description">
+                    Our passion for photography helps us capture emotions,
+                    celebrations, wedding memories and beautiful moments
+                    with creativity and perfection.
+                </p>
+
+                <!-- FEATURES -->
+                <div class="about-features">
+
+                    <div class="feature-item">
+                        <div class="feature-icon">✦</div>
+                        <div>
+                            <h4>Creative Vision</h4>
+                            <p>Every frame tells a story.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">✧</div>
+                        <div>
+                            <h4>Special Moments</h4>
+                            <p>Memories that last forever.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- BUTTON -->
+                <a href="#services" class="about-button">
+                    <span>Discover More</span>
+
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                </a>
+
+            </div>
 
         </div>
 
-    </div>
-
-</section>
-<!-- ================= END ABOUT SECTION ================= -->
- 
+    </section>
+    <!-- ================= END ABOUT SECTION ================= -->
 
 
 
@@ -298,7 +293,8 @@
 
 
 
- <!-- ================= SERVICES SECTION ================= -->
+
+    <!-- ================= SERVICES SECTION ================= -->
     <section class="services-section" id="services">
         <div class="services-container">
 
@@ -306,7 +302,8 @@
             <div class="services-header">
                 <span class="services-sub">WHAT WE OFFER</span>
                 <h2 class="services-title">Our Photography Services</h2>
-                <p class="services-desc">We turn your beautiful moments into timeless memories with artistic precision and care.</p>
+                <p class="services-desc">We turn your beautiful moments into timeless memories with artistic precision
+                    and care.</p>
             </div>
 
             <!-- SERVICES GRID (6 Cards) -->
@@ -315,17 +312,15 @@
                 <!-- 1. WEDDING PHOTOGRAPHY -->
                 <article class="service-card">
                     <div class="service-media">
-                        <img
-                            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"
-                            alt="Wedding Photography"
-                            loading="lazy"
-                        >
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"
+                            alt="Wedding Photography" loading="lazy">
                         <div class="service-overlay"></div>
                     </div>
                     <div class="service-content">
                         <div class="service-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                <path
+                                    d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
                             </svg>
                         </div>
                         <h3>Wedding Photography</h3>
@@ -336,17 +331,14 @@
                 <!-- 2. PRE WEDDING SHOOT -->
                 <article class="service-card">
                     <div class="service-media">
-                        <img
-                            src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80"
-                            alt="Pre Wedding Shoot"
-                            loading="lazy"
-                        >
+                        <img src="Pre Wedding Shoot.jpeg" alt="Pre Wedding Shoot" loading="lazy">
                         <div class="service-overlay"></div>
                     </div>
                     <div class="service-content">
                         <div class="service-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M4 4h3l2-3h6l2 3h3c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm8 3c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 2c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z"/>
+                                <path
+                                    d="M4 4h3l2-3h6l2 3h3c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm8 3c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 2c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z" />
                             </svg>
                         </div>
                         <h3>Pre Wedding Shoot</h3>
@@ -357,17 +349,14 @@
                 <!-- 3. PORTRAIT PHOTOGRAPHY -->
                 <article class="service-card">
                     <div class="service-media">
-                        <img
-                            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=80"
-                            alt="Portrait Photography"
-                            loading="lazy"
-                        >
+                        <img src="PORTRAIT PHOTOGRAPHY.webp" alt="Portrait Photography" loading="lazy">
                         <div class="service-overlay"></div>
                     </div>
                     <div class="service-content">
                         <div class="service-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                                <path
+                                    d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
                             </svg>
                         </div>
                         <h3>Portrait Photography</h3>
@@ -378,17 +367,15 @@
                 <!-- 4. EVENT PHOTOGRAPHY -->
                 <article class="service-card">
                     <div class="service-media">
-                        <img
-                            src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80"
-                            alt="Event Photography"
-                            loading="lazy"
-                        >
+                        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80"
+                            alt="Event Photography" loading="lazy">
                         <div class="service-overlay"></div>
                     </div>
                     <div class="service-content">
                         <div class="service-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M7.5 2c-.28 0-.5.22-.5.5v3.31C5.06 6.55 3.5 8.5 3.5 11c0 2.22 1.21 4.14 3 5.19V22h2v-5.81c1.79-1.05 3-2.97 3-5.19 0-2.5-1.56-4.45-3.5-5.19V2.5c0-.28-.22-.5-.5-.5zm9 0c-.28 0-.5.22-.5.5v3.31c-1.94.74-3.5 2.69-3.5 5.19 0 2.22 1.21 4.14 3 5.19V22h2v-5.81c1.79-1.05 3-2.97 3-5.19 0-2.5-1.56-4.45-3.5-5.19V2.5c0-.28-.22-.5-.5-.5z"/>
+                                <path
+                                    d="M7.5 2c-.28 0-.5.22-.5.5v3.31C5.06 6.55 3.5 8.5 3.5 11c0 2.22 1.21 4.14 3 5.19V22h2v-5.81c1.79-1.05 3-2.97 3-5.19 0-2.5-1.56-4.45-3.5-5.19V2.5c0-.28-.22-.5-.5-.5zm9 0c-.28 0-.5.22-.5.5v3.31c-1.94.74-3.5 2.69-3.5 5.19 0 2.22 1.21 4.14 3 5.19V22h2v-5.81c1.79-1.05 3-2.97 3-5.19 0-2.5-1.56-4.45-3.5-5.19V2.5c0-.28-.22-.5-.5-.5z" />
                             </svg>
                         </div>
                         <h3>Event Photography</h3>
@@ -399,17 +386,15 @@
                 <!-- 5. MATERNITY & FAMILY -->
                 <article class="service-card">
                     <div class="service-media">
-                        <img
-                            src="https://images.unsplash.com/photo-1511895466327-64a4f9d999e8?auto=format&fit=crop&w=900&q=80"
-                            alt="Maternity and Family Photography"
-                            loading="lazy"
-                        >
+                        <img src="https://images.unsplash.com/photo-1511895466327-64a4f9d999e8?auto=format&fit=crop&w=900&q=80"
+                            alt="Maternity and Family Photography" loading="lazy">
                         <div class="service-overlay"></div>
                     </div>
                     <div class="service-content">
                         <div class="service-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+                                <path
+                                    d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
                             </svg>
                         </div>
                         <h3>Maternity &amp; Family</h3>
@@ -420,17 +405,14 @@
                 <!-- 6. FASHION & EDITORIAL -->
                 <article class="service-card">
                     <div class="service-media">
-                        <img
-                            src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80"
-                            alt="Fashion and Editorial Photography"
-                            loading="lazy"
-                        >
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80"
+                            alt="Fashion and Editorial Photography" loading="lazy">
                         <div class="service-overlay"></div>
                     </div>
                     <div class="service-content">
                         <div class="service-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 3l2.4 5.2L20 9l-4 4.1.9 5.7L12 16.1l-4.9 2.7.9-5.7L4 9l5.6-.8L12 3z"/>
+                                <path d="M12 3l2.4 5.2L20 9l-4 4.1.9 5.7L12 16.1l-4.9 2.7.9-5.7L4 9l5.6-.8L12 3z" />
                             </svg>
                         </div>
                         <h3>Fashion &amp; Editorial</h3>
@@ -445,7 +427,7 @@
     <!-- ================= END SERVICES SECTION ================= -->
 
 
-\
+    \
 
 
 
@@ -460,7 +442,7 @@
 
 
 
-   <!-- ================= RECENT WORKS SECTION ================= -->
+    <!-- ================= RECENT WORKS SECTION ================= -->
     <section class="recent-works-section" id="recent-works">
         <div class="recent-works-container">
 
@@ -475,7 +457,8 @@
 
                 <!-- 1 -->
                 <div class="work-card">
-                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" alt="Bridal Bouquet" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"
+                        alt="Bridal Bouquet" loading="lazy">
                     <div class="work-overlay">
                         <span class="work-title">Bridal Moments</span>
                         <span class="work-zoom" aria-hidden="true">
@@ -491,7 +474,8 @@
 
                 <!-- 2 -->
                 <div class="work-card">
-                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80" alt="Wedding Celebration" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80"
+                        alt="Wedding Celebration" loading="lazy">
                     <div class="work-overlay">
                         <span class="work-title">Wedding Celebration</span>
                         <span class="work-zoom" aria-hidden="true">
@@ -507,7 +491,8 @@
 
                 <!-- 3 -->
                 <div class="work-card">
-                    <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=80" alt="Beach Couple Portrait" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=80"
+                        alt="Beach Couple Portrait" loading="lazy">
                     <div class="work-overlay">
                         <span class="work-title">Seaside Vows</span>
                         <span class="work-zoom" aria-hidden="true">
@@ -523,7 +508,8 @@
 
                 <!-- 4 -->
                 <div class="work-card">
-                    <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=900&q=80" alt="Wedding Rings" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=900&q=80"
+                        alt="Wedding Rings" loading="lazy">
                     <div class="work-overlay">
                         <span class="work-title">Forever Rings</span>
                         <span class="work-zoom" aria-hidden="true">
@@ -539,7 +525,8 @@
 
                 <!-- 5 -->
                 <div class="work-card">
-                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="Wedding Event" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80"
+                        alt="Wedding Event" loading="lazy">
                     <div class="work-overlay">
                         <span class="work-title">Wedding Event</span>
                         <span class="work-zoom" aria-hidden="true">
@@ -555,7 +542,8 @@
 
                 <!-- 6 -->
                 <div class="work-card">
-                    <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=900&q=80" alt="Mr and Mrs Sign" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=900&q=80"
+                        alt="Mr and Mrs Sign" loading="lazy">
                     <div class="work-overlay">
                         <span class="work-title">Mr &amp; Mrs</span>
                         <span class="work-zoom" aria-hidden="true">
@@ -595,14 +583,11 @@
             <h2 class="cta-title">Let's Capture Your Moments</h2>
             <p class="cta-desc">Have a special occasion coming up? We would love to hear from you.</p>
 
-            <a
-                href="https://wa.me/919876543210?text=Hello%20Bhim%20Photo%20Studio!%20I%20would%20like%20to%20inquire%20about%20a%20photoshoot."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="cta-whatsapp-btn"
-            >
+            <a href="https://wa.me/9955884458?text=Hello%20Bhim%20Photo%20Studio!%20I%20would%20like%20to%20inquire%20about%20a%20photoshoot."
+                target="_blank" rel="noopener noreferrer" class="cta-whatsapp-btn">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.14.11-1.84-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.13.07.72-.17 1.4z"/>
+                    <path
+                        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.14.11-1.84-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.13.07.72-.17 1.4z" />
                 </svg>
                 <span>Contact on WhatsApp</span>
             </a>
@@ -620,7 +605,8 @@
                 <div class="wa-studio-info">
                     <div class="wa-avatar">
                         <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M4 4h3l2-3h6l2 3h3c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm8 3c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 2c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z"/>
+                            <path
+                                d="M4 4h3l2-3h6l2 3h3c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm8 3c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 2c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z" />
                         </svg>
                         <span class="wa-online-dot"></span>
                     </div>
@@ -635,29 +621,28 @@
             <div class="wa-chat-body">
                 <div class="wa-message-bubble">
                     <span class="wa-sender">Bhim Photo Studio</span>
-                    <p>Hi there! 👋 Looking for Wedding, Pre-Wedding, or Event photography? Select a topic or send us a message below.</p>
+                    <p>Hi there! 👋 Looking for Wedding, Pre-Wedding, or Event photography? Select a topic or send us a
+                        message below.</p>
                     <span class="wa-time">Just now</span>
                 </div>
 
                 <!-- QUICK REPLY CHIPS -->
                 <div class="wa-quick-replies">
-                    <button type="button" class="wa-chip" data-msg="Hi! I want to know Wedding Photography packages.">💍 Wedding Package</button>
-                    <button type="button" class="wa-chip" data-msg="Hello! I would like to book a Pre-Wedding Shoot.">📸 Pre-Wedding Shoot</button>
-                    <button type="button" class="wa-chip" data-msg="Hi! Please share details for Event / Portrait photography.">🎉 Event / Portrait</button>
+                    <button type="button" class="wa-chip" data-msg="Hi! I want to know Wedding Photography packages.">💍
+                        Wedding Package</button>
+                    <button type="button" class="wa-chip" data-msg="Hello! I would like to book a Pre-Wedding Shoot.">📸
+                        Pre-Wedding Shoot</button>
+                    <button type="button" class="wa-chip"
+                        data-msg="Hi! Please share details for Event / Portrait photography.">🎉 Event /
+                        Portrait</button>
                 </div>
             </div>
 
             <form class="wa-chat-footer" id="waChatForm">
-                <input
-                    type="text"
-                    id="waMessageInput"
-                    placeholder="Type your message..."
-                    autocomplete="off"
-                    required
-                >
+                <input type="text" id="waMessageInput" placeholder="Type your message..." autocomplete="off" required>
                 <button type="submit" class="wa-send-btn" aria-label="Send on WhatsApp">
                     <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
                     </svg>
                 </button>
             </form>
@@ -667,7 +652,8 @@
         <button class="wa-float-btn" id="waFloatBtn" aria-label="Chat on WhatsApp">
             <span class="wa-pulse-ring"></span>
             <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.14.11-1.84-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.13.07.72-.17 1.4z"/>
+                <path
+                    d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.14.11-1.84-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.13.07.72-.17 1.4z" />
             </svg>
             <span class="wa-float-label">Chat with us</span>
         </button>
@@ -687,7 +673,7 @@
 
 
 
-        <!-- ================= FOOTER SECTION ================= -->
+    <!-- ================= FOOTER SECTION ================= -->
     <footer class="studio-footer">
         <div class="footer-top-line" aria-hidden="true"></div>
 
@@ -699,7 +685,8 @@
                     <a href="#home" class="footer-logo">
                         <span class="logo-badge" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M4 4h3l2-3h6l2 3h3c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm8 3c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 2c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z"/>
+                                <path
+                                    d="M4 4h3l2-3h6l2 3h3c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm8 3c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 2c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z" />
                             </svg>
                         </span>
                         <div class="logo-text">
@@ -709,14 +696,18 @@
                     </a>
 
                     <p class="footer-about">
-                        “Framing emotions, light, and timeless stories.” From grand weddings to intimate portraits, we turn fleeting moments into art you cherish forever.
+                        “Framing emotions, light, and timeless stories.” From grand weddings to intimate portraits, we
+                        turn fleeting moments into art you cherish forever.
                     </p>
 
                     <!-- SOCIAL MEDIA ICONS (Instagram, Facebook, YouTube, WhatsApp) -->
                     <div class="footer-socials" aria-label="Social Media Links">
                         <!-- Instagram -->
-                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram" title="Follow on Instagram">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                        <a href="https://www.instagram.com/bhim_photography_2007?knvt=cWM0eXB1ajhjZDUz" target="_blank"
+                            rel="noopener noreferrer" class="social-link" aria-label="Instagram"
+                            title="Follow on Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                                stroke-linecap="round" stroke-linejoin="round">
                                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
                                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
@@ -724,23 +715,29 @@
                         </a>
 
                         <!-- Facebook -->
-                        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook" title="Follow on Facebook">
+                        <a href="https://www.facebook.com/share/1HAwveuQEB/" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="Facebook" title="Follow on Facebook">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+                                <path
+                                    d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
                             </svg>
                         </a>
 
                         <!-- YouTube -->
-                        <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube" title="Watch Films on YouTube">
+                        <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="social-link"
+                            aria-label="YouTube" title="Watch Films on YouTube">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.55A3.02 3.02 0 0 0 .5 6.19 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14c1.88.55 9.38.55 9.38.55s7.5 0 9.38-.55a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.81zM9.6 15.6V8.4l6.27 3.6-6.27 3.6z"/>
+                                <path
+                                    d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.55A3.02 3.02 0 0 0 .5 6.19 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14c1.88.55 9.38.55 9.38.55s7.5 0 9.38-.55a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.81zM9.6 15.6V8.4l6.27 3.6-6.27 3.6z" />
                             </svg>
                         </a>
 
                         <!-- WhatsApp -->
-                        <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp" title="Chat on WhatsApp">
+                        <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="WhatsApp" title="Chat on WhatsApp">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.14.11-1.84-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.13.07.72-.17 1.4z"/>
+                                <path
+                                    d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.14.11-1.84-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.13.07.72-.17 1.4z" />
                             </svg>
                         </a>
                     </div>
@@ -779,7 +776,8 @@
                         <li>
                             <span class="contact-icon" aria-hidden="true">
                                 <svg viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
                                 </svg>
                             </span>
                             <span>Main Market Road, Near City Center, India</span>
@@ -787,7 +785,8 @@
                         <li>
                             <span class="contact-icon" aria-hidden="true">
                                 <svg viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                                    <path
+                                        d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
                                 </svg>
                             </span>
                             <a href="tel:+919876543210">+91 98765 43210</a>
@@ -795,7 +794,8 @@
                         <li>
                             <span class="contact-icon" aria-hidden="true">
                                 <svg viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+                                    <path
+                                        d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
                                 </svg>
                             </span>
                             <a href="mailto:hello@bhimphotostudio.com">hello@bhimphotostudio.com</a>
@@ -803,7 +803,7 @@
                         <li>
                             <span class="contact-icon" aria-hidden="true">
                                 <svg viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 11h-4V7h2v4h2z"/>
+                                    <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 11h-4V7h2v4h2z" />
                                 </svg>
                             </span>
                             <span>Mon – Sun: 10:00 AM – 8:30 PM</span>
@@ -816,7 +816,8 @@
             <!-- BOTTOM COPYRIGHT BAR -->
             <div class="footer-bottom">
                 <p class="copyright">
-                    &copy; <span id="currentYear">2026</span> <strong>Bhim Photo Studio</strong>. All Rights Reserved. Crafted with passion for photography.
+                    &copy; <span id="currentYear">2026</span> <strong>Bhim Photo Studio</strong>. All Rights Reserved.
+                    Crafted with passion for photography.
                 </p>
 
                 <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
@@ -835,7 +836,8 @@
 
 
 
-  <!-- Separate JavaScript File -->
-  <script src="script.js"></script>
+    <!-- Separate JavaScript File -->
+    <script src="script.js"></script>
 </body>
+
 </html>

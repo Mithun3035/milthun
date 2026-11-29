@@ -69,7 +69,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 document.addEventListener("DOMContentLoaded", () => {
     // Apna WhatsApp number yahan dalen (Country code ke saath, bina '+' ke)
-    const STUDIO_WHATSAPP_NUMBER = "919876543210";
+    const STUDIO_WHATSAPP_NUMBER = "9955884458";
 
     const waFloatBtn = document.getElementById("waFloatBtn");
     const waChatBox = document.getElementById("waChatBox");

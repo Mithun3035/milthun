@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Bhim Photo Studio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #080808;
+            color: #fff;
+        }
+
+        .contact-container {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 60px;
+            padding: 80px 9%;
+            background:
+                linear-gradient(rgba(0,0,0,.88), rgba(0,0,0,.92)),
+                url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=85")
+                center/cover no-repeat;
+        }
+
+        /* LEFT CONTENT */
+
+        .contact-info {
+            animation: slideLeft 1s ease;
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 27px;
+            letter-spacing: 4px;
+            color: #d6b36a;
+            margin-bottom: 15px;
+        }
+
+        .logo span {
+            display: block;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 10px;
+            letter-spacing: 7px;
+            color: #fff;
+            margin-top: 5px;
+        }
+
+        .small-title {
+            color: #d6b36a;
+            letter-spacing: 4px;
+            font-size: 12px;
+            margin-top: 55px;
+            margin-bottom: 18px;
+        }
+
+        .contact-info h1 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(35px, 4vw, 55px);
+            line-height: 1.2;
+            font-weight: 500;
+            margin-bottom: 22px;
+        }
+
+        .contact-info h1 span {
+            color: #d6b36a;
+        }
+
+        .description {
+            color: #bcbcbc;
+            line-height: 1.9;
+            font-size: 14px;
+            max-width: 450px;
+            margin-bottom: 40px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 25px;
+        }
+
+        .info-item i {
+            width: 48px;
+            height: 48px;
+            display: grid;
+            place-items: center;
+            border: 1px solid #b99755;
+            color: #d6b36a;
+            border-radius: 50%;
+            font-size: 17px;
+        }
+
+        .info-item h4 {
+            font-size: 12px;
+            color: #d6b36a;
+            letter-spacing: 2px;
+            margin-bottom: 7px;
+        }
+
+        .info-item p,
+        .info-item a {
+            color: #ddd;
+            font-size: 13px;
+            text-decoration: none;
+        }
+
+        .info-item a:hover {
+            color: #d6b36a;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 13px;
+            margin-top: 35px;
+        }
+
+        .social-links a {
+            width: 42px;
+            height: 42px;
+            display: grid;
+            place-items: center;
+            border: 1px solid #555;
+            border-radius: 50%;
+            color: #d6b36a;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        .social-links a:hover {
+            background: #d6b36a;
+            color: #080808;
+            transform: translateY(-5px);
+        }
+
+        /* FORM */
+
+        .contact-form {
+            background: rgba(15,15,15,.88);
+            border: 1px solid rgba(214,179,106,.35);
+            padding: 45px;
+            backdrop-filter: blur(12px);
+            animation: slideRight 1s ease;
+        }
+
+        .contact-form h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 30px;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .contact-form .subtitle {
+            color: #aaa;
+            font-size: 12px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            color: #d6b36a;
+            margin-bottom: 10px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            background: #111;
+            border: 1px solid #333;
+            color: #fff;
+            outline: none;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 12px;
+            transition: .3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #d6b36a;
+        }
+
+        .form-group select option {
+            background: #111;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            background: #d6b36a;
+            color: #080808;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .submit-btn:hover {
+            background: #fff;
+            transform: translateY(-3px);
+        }
+
+        .submit-btn i {
+            margin-left: 10px;
+        }
+
+        /* ANIMATIONS */
+
+        @keyframes slideLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideRight {
+            from {
+                opacity: 0;
+                transform: translateX(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 850px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+                padding: 60px 7%;
+                gap: 45px;
+            }
+
+            .small-title {
+                margin-top: 35px;
+            }
+        }
+
+        @media(max-width: 500px) {
+            .contact-container {
+                padding: 45px 6%;
+            }
+
+            .contact-form {
+                padding: 25px 20px;
+            }
+
+            .contact-form h2 {
+                font-size: 25px;
+            }
+
+            .contact-info h1 {
+                font-size: 36px;
+            }
+
+            .logo {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="contact-container">
+
+        <!-- CONTACT INFORMATION -->
+
+        <section class="contact-info">
+
+            <div class="logo">
+                BHIM
+                <span>PHOTO STUDIO</span>
+            </div>
+
+            <p class="small-title">GET IN TOUCH</p>
+
+            <h1>
+                Let's Talk About
+                <span>Your Moments.</span>
+            </h1>
+
+            <p class="description">
+                Every beautiful moment deserves to be remembered.
+                Contact Bhim Photo Studio for weddings, portraits,
+                events and professional photography services.
+            </p>
+
+            <div class="info-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <h4>CALL US</h4>
+                    <a href="tel:+919955884458">+91 99558 84458</a>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <i class="fa-brands fa-whatsapp"></i>
+                <div>
+                    <h4>WHATSAPP</h4>
+                    <a href="https://wa.me/919955884458" target="_blank">
+                        Chat With Us
+                    </a>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h4>EMAIL US</h4>
+                    <a href="mailto:hello@bhimphotostudio.com">
+                        hello@bhimphotostudio.com
+                    </a>
+                </div>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/bhim_photography_2007?knvt=cWM0eXB1ajhjZDUz"
+                   target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://www.facebook.com/share/1HAwveuQEB/"
+                   target="_blank" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="https://youtube.com/"
+                   target="_blank" aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT FORM -->
+
+        <section class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <p class="subtitle">
+                Tell us about your special occasion.
+                We would love to hear from you.
+            </p>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="name">YOUR NAME</label>
+                    <input type="text" id="name"
+                           placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">PHONE NUMBER</label>
+                    <input type="tel" id="phone"
+                           placeholder="Enter your phone number"
+                           pattern="[0-9+\-\s]{10,15}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">SELECT SERVICE</label>
+                    <select id="service" required>
+                        <option value="">Choose a service</option>
+                        <option>Wedding Photography</option>
+                        <option>Pre-Wedding Shoot</option>
+                        <option>Portrait Photography</option>
+                        <option>Birthday Photography</option>
+                        <option>Event Photography</option>
+                        <option>Other Services</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">EVENT DATE</label>
+                    <input type="date" id="date">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">YOUR MESSAGE</label>
+                    <textarea id="message"
+                        placeholder="Tell us about your requirements..."
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    SEND MESSAGE
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <script>
+        const form = document.getElementById("contactForm");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const phone = document.getElementById("phone").value.trim();
+            const service = document.getElementById("service").value;
+            const date = document.getElementById("date").value;
+            const message = document.getElementById("message").value.trim();
+
+            const whatsappNumber = "919955884458";
+
+            const text =
+                "Hello Bhim Photo Studio!%0A%0A" +
+                "Name: " + encodeURIComponent(name) + "%0A" +
+                "Phone: " + encodeURIComponent(phone) + "%0A" +
+                "Service: " + encodeURIComponent(service) + "%0A" +
+                "Event Date: " + encodeURIComponent(date || "Not specified") + "%0A" +
+                "Message: " + encodeURIComponent(message);
+
+            const whatsappURL =
+                "https://wa.me/" + whatsappNumber + "?text=" + text;
+
+            window.open(whatsappURL, "_blank");
+
+        });
+    </script>
+
+</body>
+</html>

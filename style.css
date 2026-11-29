@@ -1200,11 +1200,7 @@ body {
    BHIM PHOTO STUDIO - SERVICES SECTION
 ========================================= */
 
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
-}
+
 
 .services-section {
     width: 100%;
@@ -1447,11 +1443,7 @@ body {
 
 
 
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
+
 
 body {
     background-color: #121212;
@@ -2035,13 +2027,7 @@ body {
    BHIM PHOTO STUDIO - FOOTER SECTION
 ========================================= */
 
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
+
 
 .studio-footer {
     position: relative;
