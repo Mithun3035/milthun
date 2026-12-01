@@ -435,37 +435,38 @@
 
     </main>
 
+<script>
+    
+const form = document.getElementById("contactForm");
 
-    <script>
-        const form = document.getElementById("contactForm");
+form.addEventListener("submit", function (event) {
+    event.preventDefault();
 
-        form.addEventListener("submit", function(event) {
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const service = document.getElementById("service").value;
+    const date = document.getElementById("date").value;
+    const message = document.getElementById("message").value.trim();
 
-            event.preventDefault();
+    const whatsappNumber = "919955884458";
 
-            const name = document.getElementById("name").value.trim();
-            const phone = document.getElementById("phone").value.trim();
-            const service = document.getElementById("service").value;
-            const date = document.getElementById("date").value;
-            const message = document.getElementById("message").value.trim();
+    const whatsappMessage =
+        `Hello Bhim Photo Studio!
 
-            const whatsappNumber = "919955884458";
+Name: ${name}
+Phone: ${phone}
+Service: ${service}
+Event Date: ${date || "Not specified"}
+Message: ${message}`;
 
-            const text =
-                "Hello Bhim Photo Studio!%0A%0A" +
-                "Name: " + encodeURIComponent(name) + "%0A" +
-                "Phone: " + encodeURIComponent(phone) + "%0A" +
-                "Service: " + encodeURIComponent(service) + "%0A" +
-                "Event Date: " + encodeURIComponent(date || "Not specified") + "%0A" +
-                "Message: " + encodeURIComponent(message);
+    const whatsappURL =
+        "https://wa.me/" + whatsappNumber +
+        "?text=" + encodeURIComponent(whatsappMessage);
 
-            const whatsappURL =
-                "https://wa.me/" + whatsappNumber + "?text=" + text;
-
-            window.open(whatsappURL, "_blank");
-
-        });
-    </script>
+    // Mobile and laptop compatible navigation
+    window.location.href = whatsappURL;
+});
+</script>
 
 </body>
 </html>
